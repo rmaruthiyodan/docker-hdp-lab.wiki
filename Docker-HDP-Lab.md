@@ -1,16 +1,16 @@
-### Objective
+#### Objective
 
 ###### To achieve the target of building and starting a complete HDP cluster in less than 5 minutes, using Docker based instances.
 
 
-### Introduction
+#### Introduction
 
 To automate building HDP clusters at such a fast pace, we Run HDP Clusters using Docker based instances, where each docker instance represents a cluster node.
 And we prepare ambari-agent and ambari-server images for various releases in addition to maintaining a local HDP repository for all possible versions.
 Further, we make use of Ambari blueprints to install and start HDP services in the clusters.
 
 
-### Building a Docker HDP Lab
+#### Building a Docker HDP Lab
 
 Multiple Docker Host Machines can be used in a Docker Swarm cluster to provide the required hardware resources to the instances.
 ######Use the following instructions to setup multiple Docker Host machines in a Swarm cluster, using an RHEL 7/Centos 7/OEL 7 server:
