@@ -1,5 +1,3 @@
-# docker-hdp-lab
-
 ### Objective
 
 ###### To achieve the target of building and starting a complete HDP cluster in less than 5 minutes, using Docker based instances.
