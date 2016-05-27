@@ -2,7 +2,7 @@
 
 #### Objective
 
-###### To achieve the target of building and starting a complete HDP cluster in less than 5 minutes, using Docker based instances.
+##### To achieve the target of building and starting a complete HDP cluster in less than 5 minutes, using Docker based instances.
 
 
 #### Introduction
@@ -14,9 +14,9 @@ Further, we make use of Ambari blueprints to install and start HDP services in t
 
 #### Building a Docker HDP Lab
 
-Multiple Docker Host Machines can be used in a Docker Swarm cluster to provide the required hardware resources to the instances.
-######Use the following instructions to setup multiple Docker Host machines in a Swarm cluster, using an RHEL 7/Centos 7/OEL 7 server 
-(and the same is also applicable for a single Node setup):
+Multiple Docker Host Machines can be used in a Docker Swarm cluster to provide the required hardware resources to the instances.  
+
+#####Use the following instructions to setup multiple (or single) Docker Host machines in a Swarm cluster, using an RHEL 7/Centos 7/OEL 7 server  
 
 
 Repeat these steps for all the Docker Host Machines-
