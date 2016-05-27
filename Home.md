@@ -20,7 +20,8 @@ Multiple Docker Host Machines can be used in a Docker Swarm cluster to provide t
 
 (Repeat these steps for all the Docker Host Machines)
 
-*1. Install the required Docker packages (refer: https://docs.docker.com/engine/installation/linux/centos/ )
+*1. Install the required Docker packages  
+(refer: https://docs.docker.com/engine/installation/linux/centos/ )
 
 *2. Download the docker-hdp-lab setup files:  
 
@@ -70,9 +71,9 @@ Execute:
 
 	.# source /etc/docker-hdp-lab.conf
 	
-	.# nohup ./build_image http://$LOCAL_REPO_NODE/AMBARI-2.2.2.0/centos6/2.2.2.0-460/ &
+	.# nohup ./build_image.sh 2.2.2.0 http://$LOCAL_REPO_NODE/AMBARI-2.2.2.0/centos6/2.2.2.0-460/ &
 
-Monitor "nohup.out" for completion. It will take more than an hour in any case.
+Monitor "nohup.out" for completion. It will take more than an hour for the first image. And the subsequent image builds will be faster since it would use the existing layers.
 
 
 *9. Edit cluster.props file and create your first cluster:  
