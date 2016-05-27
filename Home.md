@@ -15,10 +15,10 @@ Further, we make use of Ambari blueprints to install and start HDP services in t
 #### Building a Docker HDP Lab
 
 Multiple Docker Host Machines can be used in a Docker Swarm cluster to provide the required hardware resources to the instances.
-######Use the following instructions to setup multiple Docker Host machines in a Swarm cluster, using an RHEL 7/Centos 7/OEL 7 server:
+######Use the following instructions to setup multiple Docker Host machines in a Swarm cluster, using an RHEL 7/Centos 7/OEL 7 server (and the same can be applied for a single Node setup):
 
 
-(Repeat these steps for all the Docker Host Machines)
+Repeat these steps for all the Docker Host Machines-
 
 *1. Install the required Docker packages  
 (refer: https://docs.docker.com/engine/installation/linux/centos/ )
