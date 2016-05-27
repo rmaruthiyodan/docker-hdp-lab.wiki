@@ -26,10 +26,12 @@ Repeat these steps for all the Docker Host Machines-
 
 *2. Download the docker-hdp-lab setup files:  
 
-	.# git clone https://github.com/rmaruthiyodan/docker-hdp-lab/
+	git clone https://github.com/rmaruthiyodan/docker-hdp-lab/
 
-*3. Place the config file - "docker-hdp-lab.conf" in /etc/
-
+*3. Place the config file - "docker-hdp-lab.conf" in /etc/  
+	cd docker-hdp-lab
+	cp docker-hdp-lab.conf /etc/  
+ 
 *4. Edit the configs at "/etc/docker-hdp-lab.conf" and set the following properties as appropriate for your environment:
 
 ---
@@ -48,10 +50,10 @@ Repeat these steps for all the Docker Host Machines-
 
 *5. Check (and config if needed) that all the Docker host machines can resolve each other's hostnames (FQDN) , including its own hostname.
 
-*6. Run the setup command on all the Docker Host Machines  
+*6. Run the "install" command: 
 
 	cd docker-hdp-lab
-	./docker-hdp-lab_setup.sh
+	./install.sh
   (this  will install and configure docker-engine, and sets up & starts the Docker Swarm Cluster)
   
   
