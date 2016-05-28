@@ -87,13 +87,17 @@ For instructions on how to directly reach the instance IPs from the laptop, refe
 Note: All the Instances have root password set to “hadoop"
 
 
-   
+-----   
 
 #####How to Access the Instances directly from your laptop/desktop:
 
-The Docker Instances are part of an isolated network and are not reachable directly from the laptop/desktop machines. And direct access to the instances is important in order to access UIs of Ambari/NN/RM/HBaseMaster and several other services. Follow one of these steps in order to reach the instances directly:
+The Docker Instances are part of an isolated network and are not reachable directly from the laptop/desktop machines.  
+And direct access to the instances is important in order to access UIs of Ambari/NN/RM/HBaseMaster and several other services.  
+  
+Follow one of these steps in order to reach the instances directly:
 
-(A) Add a route, if the laptop and the servers are part of the same network
+(A) Add a route, if the laptop and the servers are part of the same network  
+
 	(On MAC)# sudo route add -net 10.0.5.0/24 -gateway <IP_Address_of_SWARM_MANAGER>    
 	(On Linux)# route add -net 10.0.5.0/24 gw <IP_Address_of_SWARM_MANAGER>  
 
