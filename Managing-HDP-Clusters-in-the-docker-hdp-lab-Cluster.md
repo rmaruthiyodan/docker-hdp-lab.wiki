@@ -45,11 +45,11 @@ Change the following properties in the file:
 
 ---
 
-> USERNAME=<username>  
-> CLUSTERNAME=<name of the cluster>  
-> CLUSTER_VERSION=<version of the cluster>  
-> HOST[1-4]=<name your hosts>  
-> HOST[1-4]_SERVICES=<add services that you need>   
+> USERNAME=\<username\>  
+> CLUSTERNAME=\<name of the cluster\>  
+> CLUSTER_VERSION=\<version of the cluster\>  
+> HOST[1-4]=\<name your hosts\>  
+> HOST[1-4]_SERVICES=\<add services that you need\>   
 
 ---  
 
@@ -61,7 +61,9 @@ Change the following properties in the file:
 
 	# show_cluster <username> 
 
-7) Open the browser and go to the  Ambari Server’s   http://<IP>:8080    —> Login as admin / admin (default)  
+7) Open the Ambari Server UI in the browswer:  
+http://\<IP\>:8080    —> Login as admin / admin (default)  
+  
 For instructions on how to directly reach the instance IPs from the laptop, refer the section at the bottom of this page - https://github.com/rmaruthiyodan/docker-hdp-lab/wiki/_new#how-to-access-the-instances-directly-from-your-laptopdesktop
 
 8) Add a new node to an existing cluster:  
