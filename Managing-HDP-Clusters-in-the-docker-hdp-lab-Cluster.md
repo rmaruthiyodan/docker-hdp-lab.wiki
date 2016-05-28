@@ -24,7 +24,7 @@ Either download the Ambari install tarball file locally (as in (a)) Or directly 
 	# source /etc/docker-hdp-lab.conf  
 	# nohup ./build_image.sh 2.2.2.0 http://$LOCAL_REPO_NODE/AMBARI-2.2.2.0/centos6/2.2.2.0-460/ &  
 
-	Or For direct public repo  
+	Or Using the direct public repo  
 
 	# nohup ./build_image.sh 2.2.2.0 http://public-repo-1.hortonworks.com/ambari/centos6/2.x/updates/2.2.2.0 &  
 
@@ -34,12 +34,12 @@ Monitor "nohup.out" for completion. It will take more than an hour for the first
 3) Setup the HDP cluster properties:
 
 	# mkdir first_cluster
-	# cp docker-hdp-lab/cluster.props first_cluster/cluster.props
+	# cp docker-hdp-lab/cluster.props  first_cluster/cluster.props
 
 4) Edit the cluster.props file and set the variables as appropriate:  
 
 	# vi cluster.props    
-	^^—> Inside cluster.props, replace the username with your name (without space) and change clustername & hostnames for every new cluster.  
+	^^^—> Inside cluster.props, replace the username with your name (without space) and change clustername & hostnames for every new cluster.  
 
 Change the following properties in the file:  
 
@@ -55,11 +55,11 @@ Change the following properties in the file:
 
 5) Create a new cluster:  
 
-	# create_cluster cluster.props  
+	# create_cluster.sh cluster.props  
 
 6) Get the IPs of the cluster nodes:  
 
-	# show_cluster <username> 
+	# show_cluster.sh <username> 
 
 7) Open the Ambari Server UI in the browswer:  
 http://\<IP\>:8080    —> Login as admin / admin (default)  
@@ -73,11 +73,11 @@ For instructions on how to directly reach the instance IPs from the laptop, refe
 
 9) To stop the cluster to be started later:  
 
-	# stop_cluster <username-clustername>  
+	# stop_cluster.sh <username-clustername>  
 
 10) To start a previously stopped cluster:  
 
-	# start_cluster <username-clustername>  
+	# start_cluster.sh <username-clustername>  
 
 10) To Delete a cluster:  
 
