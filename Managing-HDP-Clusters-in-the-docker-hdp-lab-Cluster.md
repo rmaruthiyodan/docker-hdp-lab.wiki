@@ -111,3 +111,27 @@ Follow one of these steps in order to reach the instances directly:
 
 Once the ssh tunnel is created, use the browser, to reach the Ambari UI using the address like:
 http://localhost:8888   
+
+(D) Use a IPIP Tunnel when connecting over “VPN”:
+Download the maggie_tunnel.sh script to your laptop:
+
+  # curl https://raw.githubusercontent.com/rmaruthiyodan/docker-hdp-lab/master/maggie_tunnel.sh -o maggie_tunnel.sh 
+  # chmod +x maggie_tunnel.sh
+
+- Edit the Server HostName in the script
+- And then run it as:
+  # ./maggie_tunnel.sh
+The script would ask first for the Server password and then for your laptop’s user password.
+This Allows you access Docker Instance IPs (in the range of 10.0.5.0/24) directly from your laptop.
+
+E) Run a SOCK proxy over ssh to access the Instance IPs directly:
+- On your laptop, run the command:    # ssh -D 8088 root@<Any-Docker-Host>
+
+- Edit Proxy settings of the browser and add “socks proxy”  as:
+IP:  127.0.0.1      Port: 8088 
+
+- Add  exclude domain in the bottom part of that settings to exclude:  *.com, *.net, *.in, *.org    (& more as you remember)
+- Now Open the browser and access the Instance IP directly, for example:
+http://10.0.5.50:50070   (for NN UI access)
+<< Remember to remove the proxy if some websites fails to work since they are not falling under exclusion list >>
+
